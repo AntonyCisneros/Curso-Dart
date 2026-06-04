@@ -13,5 +13,5 @@ void main() {
     "Yatora",
     ];
 
-    print (nombres);
+    print (nombres.contains("Antony"));
 }
